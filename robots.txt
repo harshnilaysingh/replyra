@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://replyra-business-solutions-private-limited.vercel.app/sitemap.xml
